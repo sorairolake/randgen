@@ -74,9 +74,9 @@ dependencies = [
 
 [[package]]
 name = "anyhow"
-version = "1.0.104"
+version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "arrayvec"
@@ -734,15 +734,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rand_isaac"
-version = "0.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "62cb7dedb2feaa5c3ea9f47b7d6f5bde397a2dd7d0305a0cd35b51588607f415"
-dependencies = [
- "rand_core 0.10.0",
-]
-
-[[package]]
 name = "rand_mt"
 version = "6.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -804,7 +795,6 @@ dependencies = [
  "rand 0.10.4",
  "rand_chacha 0.10.0",
  "rand_hc",
- "rand_isaac",
  "rand_mt",
  "rand_pcg",
  "rand_sfc",
