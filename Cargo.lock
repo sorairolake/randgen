@@ -734,15 +734,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rand_isaac"
-version = "0.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "62cb7dedb2feaa5c3ea9f47b7d6f5bde397a2dd7d0305a0cd35b51588607f415"
-dependencies = [
- "rand_core 0.10.0",
-]
-
-[[package]]
 name = "rand_mt"
 version = "6.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -753,9 +744,9 @@ dependencies = [
 
 [[package]]
 name = "rand_pcg"
-version = "0.10.2"
+version = "0.10.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "caa0f4137e1c0a72f4c651489402276c8e8e1cf081f3b0ba156d2cbeef09e86a"
+checksum = "eb95882a1e14462c69aea9984bb261293ccfe6022ef8de0eda18bd5afb0052df"
 dependencies = [
  "rand_core 0.10.0",
 ]
@@ -804,7 +795,6 @@ dependencies = [
  "rand 0.10.4",
  "rand_chacha 0.10.0",
  "rand_hc",
- "rand_isaac",
  "rand_mt",
  "rand_pcg",
  "rand_sfc",
