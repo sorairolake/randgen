@@ -6,7 +6,7 @@
 name = "randgen"
 version = "0.2.0"
 edition = "2024"
-rust-version = "1.85.0"
+rust-version = "1.95.0"
 description = "Generate pseudo-random bytes"
 repository = "https://github.com/sorairolake/randgen"
 license = "Apache-2.0 OR MIT"
