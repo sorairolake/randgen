@@ -33,7 +33,7 @@ clap_complete = "4.6.12"
 clap_complete_nushell = "4.6.0"
 indicatif = "0.18.6"
 rand_chacha = "0.10.0"
-rand_hc = { version = "0.5.0", optional = true }
+rand_hc = { version = "0.5.1", optional = true }
 rand_mt = { version = "6.1.0", optional = true }
 rand_pcg = { version = "0.10.2", optional = true }
 rand_sfc = { version = "0.2.0", optional = true }
