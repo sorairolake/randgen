@@ -16,6 +16,10 @@ project adheres to https://semver.org/[Semantic Versioning].
 
 == {compare-url}/v0.2.0\...HEAD[Unreleased]
 
+=== Changed
+
+* Bump MSRV to 1.95.0 ({pull-request-url}/367[#367])
+
 === Removed
 
 * Remove ISAAC RNGs support ({pull-request-url}/338[#338])
