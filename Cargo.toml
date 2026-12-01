@@ -49,7 +49,7 @@ features = ["std"]
 optional = true
 
 [dependencies.rand]
-version = "0.10.1"
+version = "0.10.4"
 default-features = false
 features = ["std", "sys_rng"]
 
