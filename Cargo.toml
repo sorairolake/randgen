@@ -54,7 +54,7 @@ default-features = false
 features = ["std", "sys_rng"]
 
 [dev-dependencies]
-assert_cmd = "2.2.1"
+assert_cmd = "2.2.2"
 predicates = "3.1.4"
 
 [lints.clippy]
