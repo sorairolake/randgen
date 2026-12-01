@@ -25,7 +25,7 @@ sfc = ["dep:rand_sfc"]
 xorshift = ["dep:rand_xorshift"]
 
 [dependencies]
-anyhow = "1.0.102"
+anyhow = "1.0.105"
 base64 = { version = "0.23.1", optional = true }
 byte-unit = "5.2.0"
 clap = { version = "4.6.1", features = ["derive", "wrap_help"] }
