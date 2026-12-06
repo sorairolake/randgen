@@ -55,7 +55,7 @@ pub fn run() -> anyhow::Result<()> {
 
     let pb = if opt.progress && !stdout.is_terminal() {
         let style = ProgressStyle::with_template(TEMPLATE)?;
-        ProgressBar::new(u64::try_from(output_length)?)
+        ProgressBar::new(output_length.try_into()?)
             .with_style(style)
             .with_finish(ProgressFinish::AndLeave)
     } else {
